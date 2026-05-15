@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ETL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|e:\\etl\\etl\\etlprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|solutionrelative:etl\\etlprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|e:\\etl\\helpers\\odatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|solutionrelative:helpers\\odatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|e:\\etl\\helpers\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|solutionrelative:helpers\\sqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|e:\\etl\\config\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|solutionrelative:config\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|e:\\etl\\swnavetl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|solutionrelative:swnavetl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|e:\\etl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|e:\\etl\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{E5330709-1C26-8930-2FB5-20AD2C63AC2A}|SWNavEtl.csproj|solutionrelative:appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SWNavETL.csproj",
+              "DocumentMoniker": "E:\\ETL\\SWNavETL.csproj",
+              "RelativeDocumentMoniker": "SWNavETL.csproj",
+              "ToolTip": "E:\\ETL\\SWNavETL.csproj",
+              "RelativeToolTip": "SWNavETL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-15T19:55:45.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\ETL\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\ETL\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T19:54:09.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Config.cs",
+              "DocumentMoniker": "E:\\ETL\\Config\\Config.cs",
+              "RelativeDocumentMoniker": "Config\\Config.cs",
+              "ToolTip": "E:\\ETL\\Config\\Config.cs",
+              "RelativeToolTip": "Config\\Config.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:54:09.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ETLProcessor.cs",
+              "DocumentMoniker": "E:\\ETL\\ETL\\ETLProcessor.cs",
+              "RelativeDocumentMoniker": "ETL\\ETLProcessor.cs",
+              "ToolTip": "E:\\ETL\\ETL\\ETLProcessor.cs",
+              "RelativeToolTip": "ETL\\ETLProcessor.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwAkAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:54:09.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ODataHelper.cs",
+              "DocumentMoniker": "E:\\ETL\\Helpers\\ODataHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\ODataHelper.cs",
+              "ToolTip": "E:\\ETL\\Helpers\\ODataHelper.cs",
+              "RelativeToolTip": "Helpers\\ODataHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:54:09.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SqlHelper.cs",
+              "DocumentMoniker": "E:\\ETL\\Helpers\\SqlHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\SqlHelper.cs",
+              "ToolTip": "E:\\ETL\\Helpers\\SqlHelper.cs",
+              "RelativeToolTip": "Helpers\\SqlHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:54:09.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ETL\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\ETL\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T19:54:09.626Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

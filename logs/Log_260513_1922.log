@@ -1,0 +1,4 @@
+===== [05/13/26 19:22:42.89] START ETL =====
+Log file: "E:\ETL\logs\Log_260513_1922.log"
+Args: --dry-run
+ERROR: Missing project file: "E:\ETL\SWNavEtl.csproj"
